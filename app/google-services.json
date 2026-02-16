@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "649030500761",
+    "project_id": "squadup-7b60e",
+    "storage_bucket": "squadup-7b60e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:649030500761:android:65a9a66170095fc070d308",
+        "android_client_info": {
+          "package_name": "com.avivhakak.squadup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBl2OPK94Qjl9h5btGcKiVrcgi15xWpTK0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
